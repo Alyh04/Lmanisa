@@ -6,7 +6,7 @@
 import { Platform } from 'react-native';
 
 const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const tintColorDark = '#3b82f6'; // Stronger blue for dark mode selection
 
 export const Colors = {
   light: {
